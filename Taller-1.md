@@ -9,3 +9,6 @@
 
 ## 5. Búsqueda de una película por nombre
 ![BUSQUEDA](https://github.com/user-attachments/assets/45621d9e-6d2f-426e-aac3-30df6a1f76dd)
+![image](https://github.com/user-attachments/assets/85200ad4-b081-44dd-af28-39fb8f15492e)
+
+
